@@ -20,3 +20,12 @@ Puedes instalar los paquetes necesarios usando `pip`:
 
 ```bash
 pip install google-genai python-dotenv
+```
+
+## Resultados
+resultados ejercicio1:
+![Texto alternativo](1.png)
+resultados ejercicio2:
+![Texto alternativo]()
+resultados ejercicio3:
+![Texto alternativo]()

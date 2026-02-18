@@ -36,7 +36,7 @@ def procesar_articulo(texto, tarea):
     # Llamada directa al servicio de modelos de Google
     try:
         response = client.models.generate_content(
-            model="gemini-3-flash-preview",
+            model="gemini-2.5-flash",
             contents=prompt,
             config=configuracion
         )
